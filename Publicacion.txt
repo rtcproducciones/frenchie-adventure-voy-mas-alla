@@ -1,0 +1,14 @@
+Frenchie Adventure · Voy más allá
+Frenchie Sound · RTC Producciones · 2026
+
+Publicación
+Extrae el ZIP. Sube index.html a la raíz de la carpeta publicada en GitHub Pages. El juego, su código fuente, los tres atlas de imágenes y la canción están en ese único archivo. El nombre index.html debe conservarse. La guía no es necesaria para jugar. No se requiere instalar nada.
+Abre la URL publicada en una pestaña privada. Comprueba el sonido al pulsar Jugar, pausa y reanuda. Desde Google Sites puedes enlazar esa URL.
+
+Controles
+Espacio o ↑ para saltar, otra pulsación para doble salto. ↓ para pasar bajo troncos. Escape para pausar. En horizontal puedes usar los botones táctiles. Tres vidas, siete oportunidades de recuperar corazones, 350 cristales. Si agotas las vidas puedes reiniciar o terminar en práctica sin récord.
+
+Comprobaciones con Node y Canvas y tiempo musical simulado
+70 series perfectas y 350 cristales con entradas a intervalos de 24, 30, 60 y 120 Hz. Partidas con uno y siete golpes recuperados, agotamiento y modo práctica, pausa y reinicio. Revisión de las ocho posturas de carrera y medición de posición de Frenchie y suelo a 60 Hz en la llegada. Ambos se detienen en 3:04. Se sienta en 3:04,65. Duración de audio verificada con ffprobe, 188,032 s.
+No se midieron FPS reales ni se validó en teléfonos, navegadores reales o el dominio público.
+Lluvia leve hasta 0:30. Tormenta desde 1:20 con retirada desde 1:55 hasta 2:05. Intensidad comprobada cada 0,01 s. La copia servida por HTTP local coincide con el HTML del ZIP.
